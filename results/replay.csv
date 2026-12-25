@@ -1,0 +1,883 @@
+ep,data,held,delivered
+181,"healthy, sensor",True,True
+181,"healthy, camera",True,True
+182,"healthy, sensor",True,True
+182,"healthy, camera",True,True
+183,"healthy, sensor",True,True
+183,"healthy, camera",True,True
+184,"healthy, sensor",True,True
+184,"healthy, camera",True,True
+186,"healthy, sensor",True,True
+186,"healthy, camera",True,True
+187,"healthy, sensor",True,True
+187,"healthy, camera",True,True
+188,"healthy, sensor",True,True
+188,"healthy, camera",True,True
+189,"healthy, sensor",True,True
+189,"healthy, camera",True,True
+190,"healthy, sensor",True,True
+190,"healthy, camera",True,True
+191,"healthy, sensor",True,True
+191,"healthy, camera",True,True
+192,"healthy, sensor",True,True
+192,"healthy, camera",True,True
+193,"healthy, sensor",True,True
+193,"healthy, camera",True,True
+194,"healthy, sensor",True,True
+194,"healthy, camera",True,True
+195,"healthy, sensor",False,True
+195,"healthy, camera",False,True
+196,"healthy, sensor",True,True
+196,"healthy, camera",True,True
+198,"healthy, sensor",True,True
+198,"healthy, camera",True,True
+199,"healthy, sensor",True,True
+199,"healthy, camera",True,True
+200,"healthy, sensor",False,True
+200,"healthy, camera",False,True
+201,"healthy, sensor",True,True
+201,"healthy, camera",True,True
+202,"healthy, sensor",True,True
+202,"healthy, camera",True,True
+203,"healthy, sensor",True,True
+203,"healthy, camera",True,True
+204,"healthy, sensor",True,True
+204,"healthy, camera",True,True
+205,"healthy, sensor",False,True
+205,"healthy, camera",False,True
+206,"healthy, sensor",True,True
+206,"healthy, camera",False,True
+207,"healthy, sensor",True,True
+207,"healthy, camera",True,True
+208,"healthy, sensor",True,True
+208,"healthy, camera",True,True
+210,"healthy, sensor",False,True
+210,"healthy, camera",False,True
+211,"healthy, sensor",True,True
+211,"healthy, camera",True,True
+212,"healthy, sensor",True,True
+212,"healthy, camera",True,True
+213,"healthy, sensor",True,True
+213,"healthy, camera",True,True
+214,"healthy, sensor",True,True
+214,"healthy, camera",True,True
+215,"healthy, sensor",True,True
+215,"healthy, camera",True,True
+216,"healthy, sensor",True,True
+216,"healthy, camera",True,True
+217,"healthy, sensor",True,True
+217,"healthy, camera",True,True
+218,"healthy, sensor",True,True
+218,"healthy, camera",True,True
+219,"healthy, sensor",True,True
+219,"healthy, camera",True,True
+220,"healthy, sensor",True,True
+220,"healthy, camera",True,True
+222,"healthy, sensor",True,True
+222,"healthy, camera",True,True
+223,"healthy, sensor",True,True
+223,"healthy, camera",True,True
+224,"healthy, sensor",True,True
+224,"healthy, camera",True,True
+225,"healthy, sensor",False,True
+225,"healthy, camera",False,True
+226,"healthy, sensor",True,True
+226,"healthy, camera",True,True
+227,"healthy, sensor",True,True
+227,"healthy, camera",True,True
+228,"healthy, sensor",True,True
+228,"healthy, camera",True,True
+229,"healthy, sensor",True,True
+229,"healthy, camera",True,True
+230,"healthy, sensor",True,True
+230,"healthy, camera",True,True
+231,"healthy, sensor",True,True
+231,"healthy, camera",True,True
+232,"healthy, sensor",False,False
+232,"healthy, camera",False,False
+234,"healthy, sensor",True,True
+234,"healthy, camera",True,True
+235,"healthy, sensor",False,False
+235,"healthy, camera",False,False
+236,"healthy, sensor",True,True
+236,"healthy, camera",True,True
+237,"healthy, sensor",True,True
+237,"healthy, camera",True,True
+238,"healthy, sensor",True,True
+238,"healthy, camera",True,True
+239,"healthy, sensor",True,True
+239,"healthy, camera",True,True
+240,"healthy, sensor",True,True
+240,"healthy, camera",True,True
+241,"healthy, sensor",True,True
+241,"healthy, camera",True,True
+242,"healthy, sensor",True,True
+242,"healthy, camera",True,True
+243,"healthy, sensor",True,True
+243,"healthy, camera",True,True
+244,"healthy, sensor",True,True
+244,"healthy, camera",True,True
+246,"healthy, sensor",True,True
+246,"healthy, camera",True,True
+247,"healthy, sensor",True,True
+247,"healthy, camera",True,True
+248,"healthy, sensor",True,True
+248,"healthy, camera",True,True
+249,"healthy, sensor",True,True
+249,"healthy, camera",True,True
+250,"healthy, sensor",True,True
+250,"healthy, camera",True,True
+251,"healthy, sensor",True,True
+251,"healthy, camera",True,True
+252,"healthy, sensor",True,True
+252,"healthy, camera",True,True
+253,"healthy, sensor",False,False
+253,"healthy, camera",False,False
+254,"healthy, sensor",True,True
+254,"healthy, camera",True,True
+255,"healthy, sensor",True,True
+255,"healthy, camera",True,True
+256,"healthy, sensor",True,True
+256,"healthy, camera",True,True
+258,"healthy, sensor",True,True
+258,"healthy, camera",True,True
+259,"healthy, sensor",True,False
+259,"healthy, camera",True,False
+260,"healthy, sensor",True,True
+260,"healthy, camera",True,True
+261,"healthy, sensor",True,True
+261,"healthy, camera",True,True
+262,"healthy, sensor",True,True
+262,"healthy, camera",True,True
+263,"healthy, sensor",True,True
+263,"healthy, camera",True,True
+264,"healthy, sensor",True,True
+264,"healthy, camera",True,True
+265,"healthy, sensor",True,True
+265,"healthy, camera",True,True
+266,"healthy, sensor",True,True
+266,"healthy, camera",True,True
+267,"healthy, sensor",True,True
+267,"healthy, camera",True,True
+268,"healthy, sensor",True,True
+268,"healthy, camera",True,True
+270,"healthy, sensor",True,True
+270,"healthy, camera",True,True
+271,"healthy, sensor",True,True
+271,"healthy, camera",True,True
+272,"healthy, sensor",True,True
+272,"healthy, camera",True,True
+273,"healthy, sensor",True,True
+273,"healthy, camera",True,True
+274,"healthy, sensor",True,True
+274,"healthy, camera",True,True
+275,"healthy, sensor",True,True
+275,"healthy, camera",True,True
+276,"healthy, sensor",True,True
+276,"healthy, camera",True,True
+277,"healthy, sensor",True,True
+277,"healthy, camera",True,True
+278,"healthy, sensor",True,True
+278,"healthy, camera",True,True
+279,"healthy, sensor",True,True
+279,"healthy, camera",True,True
+280,"healthy, sensor",True,True
+280,"healthy, camera",True,True
+282,"healthy, sensor",True,True
+282,"healthy, camera",True,True
+283,"healthy, sensor",True,True
+283,"healthy, camera",True,True
+284,"healthy, sensor",True,True
+284,"healthy, camera",True,True
+285,"healthy, sensor",True,True
+285,"healthy, camera",True,True
+286,"healthy, sensor",True,True
+286,"healthy, camera",True,True
+287,"healthy, sensor",True,True
+287,"healthy, camera",True,True
+288,"healthy, sensor",True,True
+288,"healthy, camera",True,True
+289,"healthy, sensor",True,True
+289,"healthy, camera",True,True
+290,"healthy, sensor",True,True
+290,"healthy, camera",True,True
+291,"healthy, sensor",True,True
+291,"healthy, camera",True,True
+292,"healthy, sensor",True,True
+292,"healthy, camera",True,False
+294,"healthy, sensor",True,True
+294,"healthy, camera",True,True
+295,"healthy, sensor",True,True
+295,"healthy, camera",True,True
+296,"healthy, sensor",True,True
+296,"healthy, camera",True,True
+297,"healthy, sensor",True,True
+297,"healthy, camera",True,True
+298,"healthy, sensor",True,True
+298,"healthy, camera",True,True
+299,"healthy, sensor",True,True
+299,"healthy, camera",True,True
+300,"healthy, sensor",True,True
+300,"healthy, camera",True,True
+301,"healthy, sensor",True,True
+301,"healthy, camera",True,True
+302,"healthy, sensor",True,True
+302,"healthy, camera",True,True
+303,"healthy, sensor",True,True
+303,"healthy, camera",True,True
+304,"healthy, sensor",True,True
+304,"healthy, camera",True,True
+306,"healthy, sensor",True,True
+306,"healthy, camera",True,True
+307,"healthy, sensor",True,True
+307,"healthy, camera",True,True
+308,"healthy, sensor",True,True
+308,"healthy, camera",True,True
+309,"healthy, sensor",True,True
+309,"healthy, camera",True,True
+310,"healthy, sensor",True,True
+310,"healthy, camera",True,True
+311,"healthy, sensor",True,True
+311,"healthy, camera",True,True
+312,"healthy, sensor",True,True
+312,"healthy, camera",True,True
+313,"healthy, sensor",True,True
+313,"healthy, camera",True,True
+314,"healthy, sensor",True,True
+314,"healthy, camera",True,True
+315,"healthy, sensor",True,True
+315,"healthy, camera",True,True
+316,"healthy, sensor",True,True
+316,"healthy, camera",True,True
+318,"healthy, sensor",True,True
+318,"healthy, camera",True,True
+319,"healthy, sensor",True,True
+319,"healthy, camera",True,True
+320,"healthy, sensor",True,True
+320,"healthy, camera",True,True
+321,"healthy, sensor",True,True
+321,"healthy, camera",True,True
+322,"healthy, sensor",True,True
+322,"healthy, camera",True,True
+323,"healthy, sensor",True,True
+323,"healthy, camera",True,True
+324,"healthy, sensor",True,True
+324,"healthy, camera",True,True
+325,"healthy, sensor",True,True
+325,"healthy, camera",True,True
+326,"healthy, sensor",True,True
+326,"healthy, camera",True,True
+327,"healthy, sensor",True,True
+327,"healthy, camera",True,True
+328,"healthy, sensor",True,True
+328,"healthy, camera",True,True
+330,"healthy, sensor",True,True
+330,"healthy, camera",True,True
+331,"healthy, sensor",True,True
+331,"healthy, camera",True,True
+332,"healthy, sensor",True,True
+332,"healthy, camera",True,True
+333,"healthy, sensor",True,True
+333,"healthy, camera",True,True
+334,"healthy, sensor",True,True
+334,"healthy, camera",True,True
+335,"healthy, sensor",True,True
+335,"healthy, camera",True,True
+336,"healthy, sensor",True,True
+336,"healthy, camera",True,True
+337,"healthy, sensor",True,True
+337,"healthy, camera",True,True
+338,"healthy, sensor",True,True
+338,"healthy, camera",True,True
+339,"healthy, sensor",True,True
+339,"healthy, camera",True,True
+340,"healthy, sensor",True,True
+340,"healthy, camera",True,True
+342,"healthy, sensor",True,True
+342,"healthy, camera",True,True
+343,"healthy, sensor",True,True
+343,"healthy, camera",True,True
+344,"healthy, sensor",True,True
+344,"healthy, camera",True,True
+345,"healthy, sensor",True,True
+345,"healthy, camera",True,True
+346,"healthy, sensor",True,True
+346,"healthy, camera",True,True
+347,"healthy, sensor",True,True
+347,"healthy, camera",True,True
+348,"healthy, sensor",True,True
+348,"healthy, camera",True,True
+349,"healthy, sensor",True,True
+349,"healthy, camera",True,True
+350,"healthy, sensor",True,True
+350,"healthy, camera",True,True
+351,"healthy, sensor",True,True
+351,"healthy, camera",True,True
+352,"healthy, sensor",True,True
+352,"healthy, camera",True,True
+354,"healthy, sensor",True,True
+354,"healthy, camera",True,True
+355,"healthy, sensor",True,True
+355,"healthy, camera",True,True
+356,"healthy, sensor",True,True
+356,"healthy, camera",True,True
+357,"healthy, sensor",False,True
+357,"healthy, camera",False,True
+358,"healthy, sensor",True,True
+358,"healthy, camera",True,True
+359,"healthy, sensor",True,True
+359,"healthy, camera",True,True
+360,"healthy, sensor",True,True
+360,"healthy, camera",True,True
+361,"healthy, sensor",True,True
+361,"healthy, camera",True,True
+362,"healthy, sensor",False,True
+362,"healthy, camera",True,True
+363,"healthy, sensor",True,True
+363,"healthy, camera",True,True
+364,"healthy, sensor",True,True
+364,"healthy, camera",True,True
+366,"healthy, sensor",True,False
+366,"healthy, camera",True,False
+367,"healthy, sensor",False,True
+367,"healthy, camera",False,True
+368,"healthy, sensor",True,True
+368,"healthy, camera",True,True
+369,"healthy, sensor",True,True
+369,"healthy, camera",True,True
+370,"healthy, sensor",True,True
+370,"healthy, camera",True,True
+371,"healthy, sensor",True,True
+371,"healthy, camera",True,True
+372,"healthy, sensor",True,True
+372,"healthy, camera",True,True
+373,"healthy, sensor",True,True
+373,"healthy, camera",True,True
+374,"healthy, sensor",True,True
+374,"healthy, camera",True,True
+375,"healthy, sensor",True,True
+375,"healthy, camera",True,True
+376,"healthy, sensor",True,True
+376,"healthy, camera",True,True
+378,"healthy, sensor",True,True
+378,"healthy, camera",True,True
+379,"healthy, sensor",True,True
+379,"healthy, camera",True,True
+380,"healthy, sensor",True,True
+380,"healthy, camera",True,True
+381,"healthy, sensor",True,True
+381,"healthy, camera",True,True
+382,"healthy, sensor",True,True
+382,"healthy, camera",True,True
+383,"healthy, sensor",True,True
+383,"healthy, camera",True,True
+384,"healthy, sensor",True,True
+384,"healthy, camera",True,True
+385,"healthy, sensor",True,True
+385,"healthy, camera",True,True
+386,"healthy, sensor",True,True
+386,"healthy, camera",True,True
+387,"healthy, sensor",True,True
+387,"healthy, camera",True,True
+388,"healthy, sensor",True,True
+388,"healthy, camera",True,True
+390,"healthy, sensor",True,True
+390,"healthy, camera",True,True
+391,"healthy, sensor",True,True
+391,"healthy, camera",True,True
+392,"healthy, sensor",True,True
+392,"healthy, camera",True,True
+393,"healthy, sensor",True,True
+393,"healthy, camera",True,True
+394,"healthy, sensor",True,True
+394,"healthy, camera",True,True
+395,"healthy, sensor",True,True
+395,"healthy, camera",True,True
+396,"healthy, sensor",True,True
+396,"healthy, camera",True,True
+397,"healthy, sensor",True,True
+397,"healthy, camera",True,True
+398,"healthy, sensor",True,True
+398,"healthy, camera",True,True
+399,"healthy, sensor",True,True
+399,"healthy, camera",True,True
+400,"healthy, sensor",True,True
+400,"healthy, camera",True,True
+402,"healthy, sensor",True,True
+402,"healthy, camera",True,True
+403,"healthy, sensor",True,True
+403,"healthy, camera",True,True
+404,"healthy, sensor",True,True
+404,"healthy, camera",True,True
+405,"healthy, sensor",True,True
+405,"healthy, camera",True,True
+406,"healthy, sensor",True,True
+406,"healthy, camera",True,True
+407,"healthy, sensor",True,True
+407,"healthy, camera",False,True
+408,"healthy, sensor",True,True
+408,"healthy, camera",True,True
+409,"healthy, sensor",True,True
+409,"healthy, camera",False,True
+410,"healthy, sensor",True,True
+410,"healthy, camera",True,True
+411,"healthy, sensor",True,True
+411,"healthy, camera",True,True
+412,"healthy, sensor",True,True
+412,"healthy, camera",False,True
+414,"healthy, sensor",True,True
+414,"healthy, camera",True,True
+415,"healthy, sensor",True,True
+415,"healthy, camera",True,True
+416,"healthy, sensor",True,True
+416,"healthy, camera",True,True
+417,"healthy, sensor",False,True
+417,"healthy, camera",False,True
+418,"healthy, sensor",True,True
+418,"healthy, camera",True,True
+419,"healthy, sensor",True,True
+419,"healthy, camera",True,True
+420,"healthy, sensor",True,True
+420,"healthy, camera",True,True
+421,"healthy, sensor",True,True
+421,"healthy, camera",True,True
+422,"healthy, sensor",False,True
+422,"healthy, camera",False,True
+423,"healthy, sensor",True,True
+423,"healthy, camera",True,True
+424,"healthy, sensor",True,False
+424,"healthy, camera",True,False
+426,"healthy, sensor",True,True
+426,"healthy, camera",True,True
+427,"healthy, sensor",False,True
+427,"healthy, camera",False,True
+428,"healthy, sensor",True,True
+428,"healthy, camera",True,True
+429,"healthy, sensor",True,True
+429,"healthy, camera",True,True
+430,"healthy, sensor",True,True
+430,"healthy, camera",True,True
+431,"healthy, sensor",True,True
+431,"healthy, camera",True,True
+432,"healthy, sensor",False,True
+432,"healthy, camera",False,True
+433,"healthy, sensor",True,True
+433,"healthy, camera",True,True
+434,"healthy, sensor",True,True
+434,"healthy, camera",True,True
+435,"healthy, sensor",True,True
+435,"healthy, camera",True,True
+436,"healthy, sensor",True,True
+436,"healthy, camera",True,True
+438,"healthy, sensor",True,True
+438,"healthy, camera",True,True
+439,"healthy, sensor",True,True
+439,"healthy, camera",True,True
+440,"healthy, sensor",True,True
+440,"healthy, camera",True,True
+441,"healthy, sensor",True,True
+441,"healthy, camera",True,True
+442,"healthy, sensor",True,True
+442,"healthy, camera",True,True
+443,"healthy, sensor",True,True
+443,"healthy, camera",True,True
+444,"healthy, sensor",True,True
+444,"healthy, camera",True,True
+445,"healthy, sensor",True,True
+445,"healthy, camera",True,True
+446,"healthy, sensor",True,True
+446,"healthy, camera",True,True
+447,"healthy, sensor",True,True
+447,"healthy, camera",True,True
+448,"healthy, sensor",True,True
+448,"healthy, camera",True,True
+450,"healthy, sensor",True,True
+450,"healthy, camera",True,True
+451,"healthy, sensor",True,True
+451,"healthy, camera",True,True
+452,"healthy, sensor",False,True
+452,"healthy, camera",False,True
+453,"healthy, sensor",True,True
+453,"healthy, camera",True,True
+454,"healthy, sensor",True,True
+454,"healthy, camera",True,True
+455,"healthy, sensor",True,True
+455,"healthy, camera",True,True
+456,"healthy, sensor",True,True
+456,"healthy, camera",True,True
+457,"healthy, sensor",False,True
+457,"healthy, camera",False,True
+458,"healthy, sensor",True,False
+458,"healthy, camera",True,False
+459,"healthy, sensor",True,True
+459,"healthy, camera",True,True
+460,"healthy, sensor",True,True
+460,"healthy, camera",True,True
+462,"healthy, sensor",False,True
+462,"healthy, camera",False,True
+463,"healthy, sensor",True,True
+463,"healthy, camera",True,True
+464,"healthy, sensor",True,False
+464,"healthy, camera",True,False
+465,"healthy, sensor",True,True
+465,"healthy, camera",True,True
+466,"healthy, sensor",True,True
+466,"healthy, camera",True,True
+467,"healthy, sensor",False,True
+467,"healthy, camera",False,True
+468,"healthy, sensor",False,False
+468,"healthy, camera",False,False
+469,"healthy, sensor",True,True
+469,"healthy, camera",True,True
+470,"healthy, sensor",True,True
+470,"healthy, camera",True,True
+471,"healthy, sensor",True,True
+471,"healthy, camera",True,True
+472,"healthy, sensor",True,True
+472,"healthy, camera",False,True
+474,"healthy, sensor",True,True
+474,"healthy, camera",True,True
+475,"healthy, sensor",True,True
+475,"healthy, camera",True,True
+476,"healthy, sensor",True,True
+476,"healthy, camera",True,True
+477,"healthy, sensor",False,True
+477,"healthy, camera",False,False
+478,"healthy, sensor",True,True
+478,"healthy, camera",True,True
+479,"healthy, sensor",True,True
+479,"healthy, camera",True,False
+480,"healthy, sensor",True,True
+480,"healthy, camera",True,True
+481,"healthy, sensor",True,True
+481,"healthy, camera",True,True
+482,"healthy, sensor",False,False
+482,"healthy, camera",False,False
+483,"healthy, sensor",True,True
+483,"healthy, camera",True,True
+484,"healthy, sensor",True,False
+484,"healthy, camera",True,True
+485,"healthy, sensor",True,True
+485,"healthy, camera",True,True
+486,"healthy, sensor",True,True
+486,"healthy, camera",True,True
+487,"healthy, sensor",False,True
+487,"healthy, camera",False,True
+488,"healthy, sensor",True,True
+488,"healthy, camera",True,True
+489,"healthy, sensor",True,False
+489,"healthy, camera",True,True
+490,"healthy, sensor",True,True
+490,"healthy, camera",True,True
+25,"ghost, as published",False,False
+25,"ghost, repaired",False,True
+26,"ghost, as published",False,False
+26,"ghost, repaired",True,True
+27,"ghost, as published",False,False
+27,"ghost, repaired",True,True
+28,"ghost, as published",False,False
+28,"ghost, repaired",True,True
+29,"ghost, as published",False,False
+29,"ghost, repaired",True,True
+30,"ghost, as published",False,False
+30,"ghost, repaired",True,True
+31,"ghost, as published",False,False
+31,"ghost, repaired",True,True
+32,"ghost, as published",False,False
+32,"ghost, repaired",True,True
+33,"ghost, as published",False,False
+33,"ghost, repaired",True,True
+34,"ghost, as published",False,False
+34,"ghost, repaired",True,True
+35,"ghost, as published",False,False
+35,"ghost, repaired",False,False
+36,"ghost, as published",False,False
+36,"ghost, repaired",True,True
+37,"ghost, as published",False,False
+37,"ghost, repaired",True,True
+38,"ghost, as published",False,False
+38,"ghost, repaired",True,True
+39,"ghost, as published",False,False
+39,"ghost, repaired",True,True
+40,"ghost, as published",False,False
+40,"ghost, repaired",False,True
+41,"ghost, as published",False,False
+41,"ghost, repaired",True,True
+42,"ghost, as published",False,False
+42,"ghost, repaired",True,True
+43,"ghost, as published",False,False
+43,"ghost, repaired",True,True
+44,"ghost, as published",False,False
+44,"ghost, repaired",True,True
+45,"ghost, as published",False,False
+45,"ghost, repaired",False,False
+46,"ghost, as published",False,False
+46,"ghost, repaired",True,True
+47,"ghost, as published",False,False
+47,"ghost, repaired",True,True
+48,"ghost, as published",False,False
+48,"ghost, repaired",True,True
+49,"ghost, as published",False,False
+49,"ghost, repaired",True,True
+50,"ghost, as published",False,False
+50,"ghost, repaired",True,True
+51,"ghost, as published",False,False
+51,"ghost, repaired",True,True
+52,"ghost, as published",False,False
+52,"ghost, repaired",True,True
+53,"ghost, as published",False,False
+53,"ghost, repaired",True,True
+54,"ghost, as published",False,False
+54,"ghost, repaired",True,True
+55,"ghost, as published",False,False
+55,"ghost, repaired",False,True
+56,"ghost, as published",False,False
+56,"ghost, repaired",False,False
+57,"ghost, as published",False,False
+57,"ghost, repaired",True,True
+58,"ghost, as published",False,False
+58,"ghost, repaired",True,True
+59,"ghost, as published",False,False
+59,"ghost, repaired",True,True
+60,"ghost, as published",False,False
+60,"ghost, repaired",True,True
+61,"ghost, as published",False,False
+61,"ghost, repaired",True,True
+62,"ghost, as published",False,False
+62,"ghost, repaired",True,True
+63,"ghost, as published",False,False
+63,"ghost, repaired",True,True
+64,"ghost, as published",False,False
+64,"ghost, repaired",True,True
+65,"ghost, as published",False,False
+65,"ghost, repaired",False,False
+66,"ghost, as published",False,False
+66,"ghost, repaired",True,True
+67,"ghost, as published",False,False
+67,"ghost, repaired",True,True
+68,"ghost, as published",False,False
+68,"ghost, repaired",True,True
+69,"ghost, as published",False,False
+69,"ghost, repaired",True,True
+70,"ghost, as published",False,False
+70,"ghost, repaired",False,False
+71,"ghost, as published",False,False
+71,"ghost, repaired",True,True
+72,"ghost, as published",False,False
+72,"ghost, repaired",True,True
+73,"ghost, as published",False,False
+73,"ghost, repaired",True,False
+74,"ghost, as published",False,False
+74,"ghost, repaired",True,True
+75,"ghost, as published",False,False
+75,"ghost, repaired",True,True
+76,"ghost, as published",False,False
+76,"ghost, repaired",True,True
+77,"ghost, as published",False,False
+77,"ghost, repaired",True,True
+78,"ghost, as published",False,False
+78,"ghost, repaired",True,True
+79,"ghost, as published",False,False
+79,"ghost, repaired",True,True
+80,"ghost, as published",False,False
+80,"ghost, repaired",True,True
+81,"ghost, as published",False,False
+81,"ghost, repaired",True,True
+82,"ghost, as published",False,False
+82,"ghost, repaired",True,True
+83,"ghost, as published",False,False
+83,"ghost, repaired",True,True
+84,"ghost, as published",False,False
+84,"ghost, repaired",True,True
+85,"ghost, as published",False,False
+85,"ghost, repaired",True,True
+86,"ghost, as published",False,False
+86,"ghost, repaired",True,True
+87,"ghost, as published",False,False
+87,"ghost, repaired",True,True
+88,"ghost, as published",False,False
+88,"ghost, repaired",True,True
+89,"ghost, as published",False,False
+89,"ghost, repaired",True,True
+90,"ghost, as published",False,False
+90,"ghost, repaired",False,False
+91,"ghost, as published",False,False
+91,"ghost, repaired",True,True
+92,"ghost, as published",False,False
+92,"ghost, repaired",True,True
+93,"ghost, as published",False,False
+93,"ghost, repaired",True,True
+94,"ghost, as published",False,False
+94,"ghost, repaired",True,True
+95,"ghost, as published",False,False
+95,"ghost, repaired",False,True
+96,"ghost, as published",False,False
+96,"ghost, repaired",True,True
+97,"ghost, as published",False,False
+97,"ghost, repaired",True,True
+98,"ghost, as published",False,False
+98,"ghost, repaired",True,True
+99,"ghost, as published",False,False
+99,"ghost, repaired",True,True
+100,"ghost, as published",False,False
+100,"ghost, repaired",False,True
+101,"ghost, as published",False,False
+101,"ghost, repaired",True,True
+102,"ghost, as published",False,False
+102,"ghost, repaired",True,True
+103,"ghost, as published",False,False
+103,"ghost, repaired",True,True
+104,"ghost, as published",False,False
+104,"ghost, repaired",True,True
+105,"ghost, as published",False,False
+105,"ghost, repaired",True,True
+106,"ghost, as published",False,False
+106,"ghost, repaired",True,True
+107,"ghost, as published",False,False
+107,"ghost, repaired",True,True
+108,"ghost, as published",False,False
+108,"ghost, repaired",True,True
+109,"ghost, as published",False,False
+109,"ghost, repaired",True,True
+110,"ghost, as published",False,False
+110,"ghost, repaired",False,False
+111,"ghost, as published",False,False
+111,"ghost, repaired",False,False
+112,"ghost, as published",False,False
+112,"ghost, repaired",True,True
+113,"ghost, as published",False,False
+113,"ghost, repaired",True,True
+114,"ghost, as published",False,False
+114,"ghost, repaired",True,True
+115,"ghost, as published",False,False
+115,"ghost, repaired",False,False
+116,"ghost, as published",False,False
+116,"ghost, repaired",True,True
+117,"ghost, as published",False,False
+117,"ghost, repaired",True,True
+118,"ghost, as published",False,False
+118,"ghost, repaired",True,True
+119,"ghost, as published",False,False
+119,"ghost, repaired",True,True
+120,"ghost, as published",False,False
+120,"ghost, repaired",False,False
+121,"ghost, as published",False,False
+121,"ghost, repaired",True,True
+122,"ghost, as published",False,False
+122,"ghost, repaired",True,True
+123,"ghost, as published",False,False
+123,"ghost, repaired",True,True
+124,"ghost, as published",False,False
+124,"ghost, repaired",True,True
+125,"ghost, as published",False,False
+125,"ghost, repaired",False,False
+126,"ghost, as published",False,False
+126,"ghost, repaired",True,True
+127,"ghost, as published",False,False
+127,"ghost, repaired",True,True
+128,"ghost, as published",False,False
+128,"ghost, repaired",True,True
+129,"ghost, as published",False,False
+129,"ghost, repaired",True,True
+130,"ghost, as published",False,False
+130,"ghost, repaired",False,False
+131,"ghost, as published",False,False
+131,"ghost, repaired",True,True
+132,"ghost, as published",False,False
+132,"ghost, repaired",True,True
+133,"ghost, as published",False,False
+133,"ghost, repaired",True,True
+134,"ghost, as published",False,False
+134,"ghost, repaired",True,True
+135,"ghost, as published",False,False
+135,"ghost, repaired",True,True
+136,"ghost, as published",False,False
+136,"ghost, repaired",True,True
+137,"ghost, as published",False,False
+137,"ghost, repaired",True,True
+138,"ghost, as published",False,False
+138,"ghost, repaired",True,True
+139,"ghost, as published",False,False
+139,"ghost, repaired",True,True
+140,"ghost, as published",False,False
+140,"ghost, repaired",True,True
+141,"ghost, as published",False,False
+141,"ghost, repaired",True,True
+142,"ghost, as published",False,False
+142,"ghost, repaired",True,True
+143,"ghost, as published",False,False
+143,"ghost, repaired",True,True
+144,"ghost, as published",False,False
+144,"ghost, repaired",True,True
+145,"ghost, as published",False,False
+145,"ghost, repaired",True,True
+146,"ghost, as published",False,False
+146,"ghost, repaired",True,True
+147,"ghost, as published",False,False
+147,"ghost, repaired",True,True
+148,"ghost, as published",False,False
+148,"ghost, repaired",True,True
+149,"ghost, as published",False,False
+149,"ghost, repaired",True,True
+150,"ghost, as published",False,False
+150,"ghost, repaired",True,True
+151,"ghost, as published",False,False
+151,"ghost, repaired",False,False
+152,"ghost, as published",False,False
+152,"ghost, repaired",True,True
+153,"ghost, as published",False,False
+153,"ghost, repaired",True,True
+154,"ghost, as published",False,False
+154,"ghost, repaired",True,True
+155,"ghost, as published",False,False
+155,"ghost, repaired",False,True
+156,"ghost, as published",False,False
+156,"ghost, repaired",True,True
+157,"ghost, as published",False,False
+157,"ghost, repaired",True,True
+158,"ghost, as published",False,False
+158,"ghost, repaired",True,True
+159,"ghost, as published",False,False
+159,"ghost, repaired",True,True
+160,"ghost, as published",False,False
+160,"ghost, repaired",True,True
+161,"ghost, as published",False,False
+161,"ghost, repaired",True,True
+162,"ghost, as published",False,False
+162,"ghost, repaired",True,True
+163,"ghost, as published",False,False
+163,"ghost, repaired",False,False
+164,"ghost, as published",False,False
+164,"ghost, repaired",True,True
+165,"ghost, as published",False,False
+165,"ghost, repaired",True,True
+166,"ghost, as published",False,False
+166,"ghost, repaired",True,True
+167,"ghost, as published",False,False
+167,"ghost, repaired",True,True
+168,"ghost, as published",False,False
+168,"ghost, repaired",True,True
+169,"ghost, as published",False,False
+169,"ghost, repaired",True,True
+170,"ghost, as published",False,False
+170,"ghost, repaired",True,True
+171,"ghost, as published",False,False
+171,"ghost, repaired",True,True
+172,"ghost, as published",False,False
+172,"ghost, repaired",True,True
+173,"ghost, as published",False,False
+173,"ghost, repaired",True,True
+174,"ghost, as published",False,False
+174,"ghost, repaired",True,True
+175,"ghost, as published",False,False
+175,"ghost, repaired",True,True
+176,"ghost, as published",False,False
+176,"ghost, repaired",True,True
+177,"ghost, as published",False,False
+177,"ghost, repaired",True,True
+178,"ghost, as published",False,False
+178,"ghost, repaired",True,True
+179,"ghost, as published",False,False
+179,"ghost, repaired",True,True
+180,"ghost, as published",False,False
+180,"ghost, repaired",True,True

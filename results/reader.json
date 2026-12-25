@@ -1,0 +1,50 @@
+{
+ "mid-train/mirror_clean_spray": {
+  "frames": 591,
+  "mean_abs_error": 0.0184,
+  "bias": 0.014,
+  "correlation": 0.98
+ },
+ "mid-train/bottle_water": {
+  "frames": 548,
+  "mean_abs_error": 0.0137,
+  "bias": -0.0068,
+  "correlation": 0.983
+ },
+ "mid-train/sealant_remover": {
+  "frames": 596,
+  "mean_abs_error": 0.0203,
+  "bias": 0.0181,
+  "correlation": 0.982
+ },
+ "mid-train/wd40": {
+  "frames": 541,
+  "mean_abs_error": 0.0235,
+  "bias": 0.0161,
+  "correlation": 0.93
+ },
+ "mid-train/peas": {
+  "frames": 426,
+  "mean_abs_error": 0.0187,
+  "bias": -0.0056,
+  "correlation": 0.968
+ },
+ "mid-train/fruit_puree": {
+  "frames": 349,
+  "mean_abs_error": 0.0247,
+  "bias": 0.0241,
+  "correlation": 0.986
+ },
+ "mid-train/bottle_oshee": {
+  "frames": 735,
+  "mean_abs_error": 0.0127,
+  "bias": -0.0061,
+  "correlation": 0.99
+ },
+ "sft/wire": {
+  "frames": 418,
+  "mean_abs_error": 0.0249,
+  "bias": 0.0204,
+  "correlation": 0.958
+ }
+}

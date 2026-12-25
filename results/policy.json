@@ -1,0 +1,164 @@
+[
+ {
+  "setting": "few healthy",
+  "input": "camera and jaw",
+  "start": "at rest",
+  "data": "as published",
+  "right_width": 0.4319,
+  "held": 0.0986,
+  "delivered": 0.2535
+ },
+ {
+  "setting": "few healthy",
+  "input": "camera and jaw",
+  "start": "at rest",
+  "data": "dropped",
+  "right_width": 0.8826,
+  "held": 0.23,
+  "delivered": 0.3662
+ },
+ {
+  "setting": "few healthy",
+  "input": "camera and jaw",
+  "start": "at rest",
+  "data": "repaired",
+  "right_width": 0.7793,
+  "held": 0.2394,
+  "delivered": 0.3052
+ },
+ {
+  "setting": "few healthy",
+  "input": "camera and jaw",
+  "start": "open",
+  "data": "as published",
+  "right_width": 0.0,
+  "held": 0.0,
+  "delivered": 0.0
+ },
+ {
+  "setting": "few healthy",
+  "input": "camera and jaw",
+  "start": "open",
+  "data": "dropped",
+  "right_width": 0.8592,
+  "held": 0.2113,
+  "delivered": 0.338
+ },
+ {
+  "setting": "few healthy",
+  "input": "camera and jaw",
+  "start": "open",
+  "data": "repaired",
+  "right_width": 0.77,
+  "held": 0.2019,
+  "delivered": 0.2864
+ },
+ {
+  "setting": "full",
+  "input": "camera and jaw",
+  "start": "at rest",
+  "data": "as published",
+  "right_width": 0.7653,
+  "held": 0.2347,
+  "delivered": 0.4038
+ },
+ {
+  "setting": "full",
+  "input": "camera and jaw",
+  "start": "at rest",
+  "data": "dropped",
+  "right_width": 0.9906,
+  "held": 0.4554,
+  "delivered": 0.4977
+ },
+ {
+  "setting": "full",
+  "input": "camera and jaw",
+  "start": "at rest",
+  "data": "repaired",
+  "right_width": 0.9906,
+  "held": 0.4225,
+  "delivered": 0.4695
+ },
+ {
+  "setting": "full",
+  "input": "camera and jaw",
+  "start": "open",
+  "data": "as published",
+  "right_width": 0.0,
+  "held": 0.0,
+  "delivered": 0.0
+ },
+ {
+  "setting": "full",
+  "input": "camera and jaw",
+  "start": "open",
+  "data": "dropped",
+  "right_width": 0.9906,
+  "held": 0.4413,
+  "delivered": 0.5023
+ },
+ {
+  "setting": "full",
+  "input": "camera and jaw",
+  "start": "open",
+  "data": "repaired",
+  "right_width": 0.9953,
+  "held": 0.3662,
+  "delivered": 0.4178
+ },
+ {
+  "setting": "full",
+  "input": "camera only",
+  "start": "at rest",
+  "data": "as published",
+  "right_width": 0.939,
+  "held": 0.23,
+  "delivered": 0.3897
+ },
+ {
+  "setting": "full",
+  "input": "camera only",
+  "start": "at rest",
+  "data": "dropped",
+  "right_width": 0.9906,
+  "held": 0.6103,
+  "delivered": 0.6338
+ },
+ {
+  "setting": "full",
+  "input": "camera only",
+  "start": "at rest",
+  "data": "repaired",
+  "right_width": 0.9953,
+  "held": 0.5775,
+  "delivered": 0.5634
+ },
+ {
+  "setting": "full",
+  "input": "camera only",
+  "start": "open",
+  "data": "as published",
+  "right_width": 0.939,
+  "held": 0.2347,
+  "delivered": 0.3897
+ },
+ {
+  "setting": "full",
+  "input": "camera only",
+  "start": "open",
+  "data": "dropped",
+  "right_width": 0.9906,
+  "held": 0.6056,
+  "delivered": 0.6244
+ },
+ {
+  "setting": "full",
+  "input": "camera only",
+  "start": "open",
+  "data": "repaired",
+  "right_width": 0.9953,
+  "held": 0.5728,
+  "delivered": 0.5399
+ }
+]
