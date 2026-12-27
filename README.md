@@ -1,5 +1,7 @@
 # Ghost grasps
 
+[![tests](https://github.com/Ilniczak/ghost-grasps/actions/workflows/tests.yml/badge.svg)](https://github.com/Ilniczak/ghost-grasps/actions/workflows/tests.yml)
+
 In 779 demonstrations from Lute's [soft-yubi-100h](https://huggingface.co/datasets/LuteCorp/soft-yubi-100h), the hand
 picks something up and carries it away while the gripper sensor reports one constant number. The camera sees the grasp,
 the data does not.
